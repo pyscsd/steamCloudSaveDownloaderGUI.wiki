@@ -1,0 +1,18 @@
+- Minimize to tray
+  - When enabled, closing the window will minimize to system tray. You can re-open the window by clicking the icon in system tray.
+- Rotation
+  - The maximum amount of saves to keep locally. Old ones will be replaced by new ones.
+- Log
+  - from other wiki
+  - Log can be seen in `%userprofile\scsd\scsd.log`
+  - You can also starts scsd-gui in console to view log in cosole
+- Start on Windows
+  - Enable to auto start scsd-gui when login to Windows.
+- Save location
+  - Where should scsd-gui save the save .
+  - Folder selector available by pressing the button.
+  - Default to `%userprofile%\scsd\saves`
+  - Make sure to move the files if you change the location.
+- Auto download interval
+  - By default, scsd-gui will auto run in every 30 minutes and download outdated saves. This option sets the interval between each check.
+  - 0: Disable auto download
