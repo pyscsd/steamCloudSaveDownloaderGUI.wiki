@@ -18,4 +18,10 @@ This is the main window you will see when you open scsd-gui
   - Last Played: Last time you have played this game according to Steam.
 
 ### Right Click Menu
-
+<p>
+<img src="https://github.com/user-attachments/assets/02474a7c-b964-4d67-8fc4-8769b4461cf2" width="70%">
+</p>
+- View Save Files
+- Open Saves Directory
+- Enable All
+- Disable All
