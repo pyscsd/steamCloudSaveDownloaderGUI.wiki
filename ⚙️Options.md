@@ -1,3 +1,7 @@
+<p>
+<img src="https://github.com/user-attachments/assets/e4b55100-aa29-445b-a428-6c5224ce56f3" width="50%">
+</p>
+
 - Save location
   - Where should scsd-gui save the save.
   - Folder selector available by pressing the button.
@@ -20,8 +24,3 @@
 - Auto Download Interval (Minutes)
   - By default, scsd-gui will auto run in every 30 minutes and download outdated saves. This option sets the interval between each check.
   - 0: Disable auto download
-
-
-<p>
-<img src="https://github.com/user-attachments/assets/e4b55100-aa29-445b-a428-6c5224ce56f3" width="50%">
-</p>
