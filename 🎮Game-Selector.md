@@ -1,5 +1,11 @@
 This is the main window you will see when you open scsd-gui
 
+### Menus
+<p>
+<img src="https://github.com/user-attachments/assets/574f305a-b620-45a7-9ede-f3a77f846f6b" width="60%">
+</p>
+
+
 ### Game Selector & Filter
 <p>
 <img src="https://github.com/user-attachments/assets/2503ccef-59f9-4943-a018-65083086c532" width="70%">
