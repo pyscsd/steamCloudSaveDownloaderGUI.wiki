@@ -11,8 +11,10 @@ This is the main window you will see when you open scsd-gui
 - Options: Opens [Option Dialog](https://github.com/pyscsd/steamCloudSaveDownloaderGUI/wiki/%E2%9A%99%EF%B8%8FOptions)
 - Refresh: Get the game info from Steam Cloud without downloading
 - Download
-- About
-- Quit
+  - Download outdated games right now. Outdated games are defined as "Last Updated" older than "Last Played"
+  - Hold `Shift` and press this button to check all games on Steam Cloud regardless outdated or not
+- About: Info about this program.
+- Quit: Quit scsd-gui directly.
 - Stop
   - Only shown if download is in progress
   - Press to stop download
