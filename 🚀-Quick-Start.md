@@ -3,7 +3,7 @@ You could find the latest version of scsd-gui at [GitHub Release Page](https://g
 
 Download the file with suffix `windows_amd64.exe` and save to your preferred location. For example `scsd-gui_v0.0.1_windows_amd64.exe`.
 
-You could safely ignore the message if Windows Defender or other anti-virus identified the program as virus.
+You could safely ignore the message if Windows Defender or other anti-virus identified the program as virus. Refer to this [tutorial](https://github.com/pyscsd/steamCloudSaveDownloaderGUI/wiki/FAQ#windows-smartscreen-is-blocking-the-app) for details.
 
 ## Login
 For scsd-gui to gain access to your Steam Cloud saves, you need to login first.
