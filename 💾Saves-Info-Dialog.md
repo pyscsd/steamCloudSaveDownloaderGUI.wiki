@@ -1,0 +1,1 @@
+"Saves Info Dialog" will be opened if you double click any game in [Game Selector](https://github.com/pyscsd/steamCloudSaveDownloaderGUI/wiki/%F0%9F%8E%AEGame-Selector)
