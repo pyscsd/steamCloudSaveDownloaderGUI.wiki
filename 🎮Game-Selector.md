@@ -21,7 +21,8 @@ This is the main window you will see when you open scsd-gui
 <p>
 <img src="https://github.com/user-attachments/assets/02474a7c-b964-4d67-8fc4-8769b4461cf2" width="70%">
 </p>
-- View Save Files
-- Open Saves Directory
-- Enable All
-- Disable All
+
+- View Save Files: Opens [Saves Info Dialog](https://github.com/pyscsd/steamCloudSaveDownloaderGUI/wiki/%F0%9F%92%BESaves-Info-Dialog)
+- Open Saves Directory: Open the game save directory in file explorer
+- Enable All: Enable download for all games
+- Disable All: Disable download for all games
