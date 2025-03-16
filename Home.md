@@ -5,4 +5,4 @@ Welcome to the steamCloudSaveDownloaderGUI wiki!
 - Game Selector
 - Saves Info Dialog
 - [Options](https://github.com/pyscsd/steamCloudSaveDownloaderGUI/wiki/Options)
-- FAQ
+- [FAQ](https://github.com/pyscsd/steamCloudSaveDownloaderGUI/wiki/FAQ)
