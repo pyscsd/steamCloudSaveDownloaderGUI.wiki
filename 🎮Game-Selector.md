@@ -22,10 +22,11 @@ This is the main window you will see when you open scsd-gui
 - Quit
   - Quit scsd-gui directly.
 - Stop
-  - Only shown if download is in progress
-  - Press to stop download
-- Auto Download (X)
-  - Shows how many minutes left before the next auto download
+  - Only shown if download is in progress.
+  - Press to stop download.
+- Auto Download (30)
+  - Shows how many minutes left before the next auto download.
+  - The 30 means next auto download is in 30 minutes.
 
 
 ## Game Selector & Filter
