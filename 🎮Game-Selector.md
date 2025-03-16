@@ -2,8 +2,22 @@ This is the main window you will see when you open scsd-gui
 
 ### Menus
 <p>
-<img src="https://github.com/user-attachments/assets/574f305a-b620-45a7-9ede-f3a77f846f6b" width="60%">
+<img src="https://github.com/user-attachments/assets/574f305a-b620-45a7-9ede-f3a77f846f6b" width="70%">
 </p>
+
+- Session
+  - Login: Self explanatory.
+  - Logout: Logout from Steam Cloud. Download features will be disabled.
+- Options: Opens [Option Dialog](https://github.com/pyscsd/steamCloudSaveDownloaderGUI/wiki/%E2%9A%99%EF%B8%8FOptions)
+- Refresh: Get the game info from Steam Cloud without downloading
+- Download
+- About
+- Quit
+- Stop
+  - Only shown if download is in progress
+  - Press to stop download
+- Auto Download (X)
+  - Shows how many minutes left before the next auto download
 
 
 ### Game Selector & Filter
