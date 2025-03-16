@@ -5,11 +5,17 @@ This is the main window you will see when you open scsd-gui
 <img src="https://github.com/user-attachments/assets/2503ccef-59f9-4943-a018-65083086c532" width="70%">
 </p>
 
+- Double click game: Will open [Saves Info Dialog](https://github.com/pyscsd/steamCloudSaveDownloaderGUI/wiki/%F0%9F%92%BESaves-Info-Dialog)
 - Filter: Entering `App ID` or `game name` at the input box with placeholder "Search APP ID / Name"
 - Sort: Clicking the headers (e.g. Name, Last Updated) will sort the rows accordingly.
 
 - Columns:
-  - Enable
+  - Enable: Checked to download the game saves. Unchecked to skip download saves for this game.
+  - Header: Game Preview
+  - App ID: App ID of the game
+  - Name: Game name
+  - Last Updated: Last time scsd-gui has checked Steam Cloud for saves.
+  - Last Played: Last time you have played this game according to Steam.
 
 ### Right Click Menu
 
