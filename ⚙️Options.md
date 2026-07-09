@@ -24,3 +24,5 @@
 - Auto Download Interval (Minutes)
   - By default, scsd-gui will auto run in every 30 minutes and download outdated saves. This option sets the interval between each check.
   - 0: Disable auto download
+- Download Local Changes Only
+  - Only download game saves if it is recently played on local by checking localconfig.vdf. Enable if you only play games on this computer. Disable otherwise.
